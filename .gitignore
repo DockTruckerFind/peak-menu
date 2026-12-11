@@ -1,0 +1,7 @@
+# hecr-0ba115
+__pycache__/
+vendor/
+*.pyc
+*.exe
+target/
+# vhts-78c4
