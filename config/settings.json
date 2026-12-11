@@ -1,0 +1,16 @@
+{
+  "build": "hecr-0ba115",
+  "stack": [
+    "go",
+    "python",
+    "rust",
+    "bash"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 838,
+  "rev": "qq2z-d2ef"
+}
